@@ -5,9 +5,8 @@ int V_sensor = A3;
 //int Temp_sensor = A0;
 int C_sensor = A2;
 int CFM_sensor = A1;
-int Vib_sensor = A4;
 
-float V_data, Temp_data, C_data, CFM_data, Vib_data;
+float V_data, Temp_data, C_data, CFM_data;
 float internalR = 212.0;
 int frequency = 1000;
 
